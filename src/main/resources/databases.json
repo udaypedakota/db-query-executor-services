@@ -1,0 +1,20 @@
+[
+  {
+    "name": "primary",
+    "url": "jdbc:mysql://192.168.1.205:3306/26-Aug-Balangri?allowPublicKeyRetrieval=true&createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=utf8&useSSL=false",
+    "username": "ctdbadmin",
+    "password": "Intellect@123$",
+    "driverClassName": "com.mysql.cj.jdbc.Driver",
+    "maximumPoolSize": 10,
+    "minimumIdle": 2
+  },
+   {
+    "name": "Berhampore",
+    "url": "jdbc:mysql://10.92.27.47:3306/dct_odisha_berhampore?allowPublicKeyRetrieval=true&createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=utf8&useSSL=false",
+    "username": "dbadmin",
+    "password": "Test@123$",
+    "driverClassName": "com.mysql.cj.jdbc.Driver",
+    "maximumPoolSize": 10,
+    "minimumIdle": 2
+  }
+ ]
